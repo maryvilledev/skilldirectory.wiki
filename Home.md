@@ -1,1 +1,1 @@
-Welcome to the skilldirectory wiki!
+[New Hire](https://github.com/maryvilledev/skilldirectory/wiki/New-Hire-List)
