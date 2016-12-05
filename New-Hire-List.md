@@ -6,8 +6,8 @@ Familiarize yourself with the following tools:
 https://www.atlassian.com/agile/developer
 
 ## Golang
-https://tour.golang.org/basics/1 
-https://golang.org/doc/install
+https://tour.golang.org/basics/1   
+https://golang.org/doc/install 
 
 ## REACT Tutorial
 https://www.tutorialspoint.com/reactjs/reactjs_overview.htm
