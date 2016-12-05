@@ -13,5 +13,5 @@ https://golang.org/doc/install
 https://www.tutorialspoint.com/reactjs/reactjs_overview.htm
 
 ## Begin work on Skill Directory Project
-https://github.com/maryvilledev/skilldirectory/issues
+https://github.com/maryvilledev/skilldirectory/issues   
 https://waffle.io/maryvilledev/skilldirectory
