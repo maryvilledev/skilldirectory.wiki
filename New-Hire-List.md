@@ -11,6 +11,7 @@ https://golang.org/doc/install
 
 ## REST Service Design
 https://blog.philipphauer.de/restful-api-design-best-practices/
+https://github.com/WhiteHouse/api-standards
 
 ## REACT Tutorial
 https://www.tutorialspoint.com/reactjs/reactjs_overview.htm
