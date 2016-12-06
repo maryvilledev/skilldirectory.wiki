@@ -9,6 +9,9 @@ https://www.atlassian.com/agile/developer
 https://tour.golang.org/basics/1   
 https://golang.org/doc/install 
 
+## REST Service Design
+https://blog.philipphauer.de/restful-api-design-best-practices/
+
 ## REACT Tutorial
 https://www.tutorialspoint.com/reactjs/reactjs_overview.htm
 
