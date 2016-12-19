@@ -1,1 +1,2 @@
 # Set of Requests for Postman
+Download [`SkillDirectory Requests.postman_collection.json`](https://drive.google.com/file/d/0B2qSqttTt8HoSTFlNXpKdDZlaVo0SmxpTXpEd19WUDFWa1lz/view) and import into Postman, or just view the file's source to see valid requests for SkillDirectory servers.
