@@ -4,6 +4,10 @@ Familiarize yourself with the following tools:
 
 ## Agile Development
 https://www.atlassian.com/agile/developer
+http://agilemanifesto.org/iso/en/manifesto.html
+
+## DevOps
+https://theagileadmin.com/what-is-devops/
 
 ## Golang
 https://tour.golang.org/basics/1   
