@@ -18,7 +18,9 @@ https://blog.philipphauer.de/restful-api-design-best-practices/
 https://github.com/WhiteHouse/api-standards
 
 ## REACT Tutorial
+https://facebook.github.io/react/docs/hello-world.html
 https://www.tutorialspoint.com/reactjs/reactjs_overview.htm
+https://github.com/uberVU/react-guide/blob/master/props-vs-state.md
 
 ## Begin work on Skill Directory Project
 https://github.com/maryvilledev/skilldirectory/issues   
