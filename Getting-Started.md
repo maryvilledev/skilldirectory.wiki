@@ -19,6 +19,8 @@ glide install
 ```
 Run `./make` to start the server locally on port 8080.
 
+If you haven't already, I suggest reading the [REST Requests](https://github.com/maryvilledev/skilldirectory/wiki/REST-Requests) page to learn how to interact with SkillDirectory once you've got it running.
+
 # Contributing to the Codebase
 All additions to the SkillDirectory codebase must be done by creating a new
 branch that "fixes" an issue, e.g. `git branch issue50`. You can name the branch
