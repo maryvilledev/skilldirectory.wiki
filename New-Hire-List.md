@@ -48,8 +48,8 @@ SkillDirectory is basically a Cassandra database that uses a REST API to
 interface with clients, so you'll want to be familiar with what REST is, and
 how to design/write a good REST API.
 
-http://www.looah.com/source/view/2284
-https://en.wikipedia.org/wiki/Representational_state_transfer
+http://www.looah.com/source/view/2284     
+https://en.wikipedia.org/wiki/Representational_state_transfer     
 https://blog.philipphauer.de/restful-api-design-best-practices/     
 https://github.com/WhiteHouse/api-standards
 
