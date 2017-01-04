@@ -10,8 +10,8 @@ odd at first, but you'll quickly grow accustomed to it.
 
 https://try.github.io
 
-P.S. Fun fact, Linus Torvalds "invented" [Git](https://www.google.com/search?q=what+does+git+mean)
-. From [Wikipedia](https://en.wikipedia.org/wiki/Git):
+P.S. Fun fact, Linus Torvalds "invented" [Git](https://www.google.com/search?q=what+does+git+mean). 
+From [Wikipedia](https://en.wikipedia.org/wiki/Git):
 > Torvalds quipped about the name git (which means unpleasant person in British 
 > English slang): "I'm an egotistical bastard, and I name all my projects after 
 > myself. First 'Linux', now 'git'."
