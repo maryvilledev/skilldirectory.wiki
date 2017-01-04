@@ -30,19 +30,16 @@ would get a response containing a body like this:
 ```json
 [
   {
-
     "id": "89999e20-d293-11e6-a266-6c4008bcfa84",
     "name": "Cassandra",
     "skill_type": "database"
   },
   {
-
     "id": "bf6da0c3-d1ea-11e6-aae1-6c4008bcfa84",
     "name": "Java",
     "skill_type": "database"
   },
   {
-
     "id": "6cd4cae8-d293-11e6-a265-6c4008bcfa84",
     "name": "Python",
     "skill_type": "scripted"
@@ -56,7 +53,6 @@ Skill" request from `http://localhost:8080/skills/[ID]` to `http://localhost:808
 then I would get a response with this body:
 ```json
 {
-
   "id": "89999e20-d293-11e6-a266-6c4008bcfa84",
   "name": "Cassandra",
   "skill_type": "database",
