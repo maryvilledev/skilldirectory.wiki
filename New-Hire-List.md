@@ -33,8 +33,8 @@ https://theagileadmin.com/what-is-devops/
 SkillDirectory is written in Go, a programming language developed by Google. Go
 is sort of like a modernized C, you might say. It might be a bit different from
 what you are used to (do you know any other language that requires the type of a
-variable to be specified _after_ its name? :P). Please run through the following
-tutorials in their entirity to get acquainted with Go. Don't worry if you don't 
+variable to be specified _after_ its name? 😛). Please run through the following
+tutorials in their entirety to get acquainted with Go. Don't worry if you don't 
 feel like a Go wizard when you finish. You'll become more fluent with it as you 
 work on the SkillDirectory project.
 
@@ -54,7 +54,7 @@ https://blog.philipphauer.de/restful-api-design-best-practices/
 https://github.com/WhiteHouse/api-standards
 
 ## REACT Tutorial
-We don't use REACT for SkillDirectory itself. But we are working on a frontend
+We don't use REACT for SkillDirectory itself. But we are working on a front end
 that is build with ReactJS. Since you're taking the time to read all this other
 stuff, you may as well go ahead and learn a bit of REACT right now:
 
