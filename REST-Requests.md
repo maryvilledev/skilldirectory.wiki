@@ -63,6 +63,16 @@ Notice that there is a fourth field in this response: `Links`. It is not
 uncommon for single GET requests to contain more information than a single
 entry in a bulk request's response. 
 
+It's worth mentioning that you can also perform GET requests right from your
+browser! After all, that's what happens whenever you load a webpage. Try it!
+Make sure SkillDirectory is running locally and contains a few skill records.
+Then, open your browser and enter this in the address bar:
+```
+http://localhost:8080/skills/
+```
+You'll get back the JSON of the existing skill records. This isn't the most
+practical method for testing REST APIs, but it sure is cool!
+
 ## POST Requests
 POST Requests add new records to the database. They will return a blank 
 reponse if the request is successfully handled by the server. Currently, these
