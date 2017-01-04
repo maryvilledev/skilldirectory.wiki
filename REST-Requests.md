@@ -1,7 +1,7 @@
 # Interacting With SkillDirectory
 SkillDirectory interacts with clients via a REST API. This means that in order
 to change information in the SkillDirectory database, you must send HTTP requests
-to the server running SkillDirectory. This can be done in a number of ways. If
+to the server [running SkillDirectory](https://github.com/maryvilledev/skilldirectory/wiki/Getting-Started#running-skilldirectory-locally). This can be done in a number of ways. If
 you want to, you can do this via a browser or [terminal](https://curl.haxx.se/),
 but I do not recommend it, as it might be rather slow and akward.
 
@@ -65,7 +65,7 @@ entry in a bulk request's response.
 
 It's worth mentioning that you can also perform GET requests right from your
 browser! After all, that's what happens whenever you load a webpage. Try it!
-Make sure SkillDirectory is running locally and contains a few skill records.
+Make sure SkillDirectory is [running locally](https://github.com/maryvilledev/skilldirectory/wiki/Getting-Started#running-skilldirectory-locally) and contains a few skill records.
 Then, open your browser and enter this in the address bar:
 ```
 http://localhost:8080/skills/
@@ -132,7 +132,7 @@ I've already explained how to use requests that have been imported into Postman,
 but it is worth explaining how to create new ones from scratch:
 
 ## Creating and Performing a POST Request:
-We can add new skills by sending POST requests to the server running locally.
+We can add new skills by sending POST requests to the server [running locally](https://github.com/maryvilledev/skilldirectory/wiki/Getting-Started#running-skilldirectory-locally).
   1. **Open** a new tab
   2. **Select** "POST" from the dropdown
   3. **Enter** the following URL: `http://localhost:8080/skills`
