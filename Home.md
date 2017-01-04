@@ -1,1 +1,1 @@
-[New Hire](https://github.com/maryvilledev/skilldirectory/wiki/New-Hire-List)
+[New Hire List](https://github.com/maryvilledev/skilldirectory/wiki/New-Hire-List)
