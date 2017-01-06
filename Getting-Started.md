@@ -17,7 +17,7 @@ Install/download the dependencies:
 cd $GOPATH/src/skilldirectory
 glide install
 ```
-Run `./make` to start the server locally on port 8080.
+Run `./make` to start the server locally on port 8080 (see https://github.com/maryvilledev/skilldirectory/wiki/Make-File for more info on the `make` file).
 
 If you haven't already, I suggest reading the [REST Requests](https://github.com/maryvilledev/skilldirectory/wiki/REST-Requests) page to learn how to interact with SkillDirectory once you've got it running.
 
