@@ -16,7 +16,8 @@ cd $GOPATH/src/skilldirectory
 
 ## Specifying Flags
 The `make` file responds to a couple of different flags, listed below (more will
-likely be added in the future). To use them, simply list them after `./make`.
+likely be added in the future). To use them, simply list them after `./make` - e.g.
+`./make --dropdata --nodebug`.
 
 * `--dropdata` - This flag causes any running instances of the `cassandra_container`
 docker image to be stopped with `docker stop`, and the `skill_directory_keyspace`
