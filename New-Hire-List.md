@@ -54,8 +54,8 @@ https://blog.philipphauer.de/restful-api-design-best-practices/
 https://github.com/WhiteHouse/api-standards
 
 ## REACT Tutorial
-We don't use REACT for SkillDirectory itself. But we are working on a front end
-that is build with ReactJS. Since you're taking the time to read all this other
+We don't use REACT for SkillDirectory itself. But we are working on a [front end
+that is build with ReactJS](https://github.com/maryvilledev/skilldirectoryui). Since you're taking the time to read all this other
 stuff, you may as well go ahead and learn a bit of REACT right now:
 
 https://facebook.github.io/react/docs/hello-world.html     
