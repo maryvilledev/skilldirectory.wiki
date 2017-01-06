@@ -17,15 +17,17 @@ cd $GOPATH/src/skilldirectory
 ## Specifying Flags
 The `make` file responds to a couple of different flags, listed below (more will
 likely be added in the future). To use them, simply list them after `./make` - e.g.
-`./make --dropdata --nodebug`.
+```
+./make --dropdata --nodebug
+```
 
 * `--dropdata` - This flag causes any running instances of the `cassandra_container`
 docker image to be stopped with `docker stop`, and the `skill_directory_keyspace`
 used by `cassandra_container` to be dropped and rebuilt. Use this flag if you
 want to clean out Cassandra and remove all records you have created, or if you
 have made changes to the database Schema by editing the  `cassandra/skill_directory_schema.cql`
-file. If you change the Schema and don't rebuild the keyspace, your changes will
-not be put into effect.
+file. **If you change the Schema and don't rebuild the keyspace, your changes will
+not be put into effect.**
 * `--nodebug` - This flag sets the logging level to `log.Info()`. The default
 logging level is `log.Debug()`, so if you do not use this flag, then you will
 see **all** output from the logger (Panic, Fatal, Error, Warn, Info & Debug).
