@@ -21,6 +21,19 @@ Run `./make` to start the server locally on port 8080 (see https://github.com/ma
 
 If you haven't already, I suggest reading the [REST Requests](https://github.com/maryvilledev/skilldirectory/wiki/REST-Requests) page to learn how to interact with SkillDirectory once you've got it running.
 
+### Troubleshooting
+If you have trouble getting the `make` file to run (especially after a fresh install), then try restarting your machine and running the following commands:
+```bash
+cd $GOPATH/skilldirectory
+docker rmi -f $(docker images)
+docker-compose down
+docker-compose rm
+docker-compose build --force-rm --no-cache --pull
+docker-compose up --force-recreate
+Ctrl+C # To stop the "cassandra_container" process
+./make # Should work after running above commands
+```
+
 # Contributing to the Codebase
 All additions to the SkillDirectory codebase must be done by creating a new
 branch that "fixes" an issue, e.g. `git branch issue50`. You can name the branch
