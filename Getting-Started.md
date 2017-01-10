@@ -60,6 +60,6 @@ To add a new dependency:
 
 # [Start Writing Go!](https://memegenerator.net/instance/59721126)
 You should now be ready to start tackling some issues/stories for the
-SkillDirectory project. Check out the [Waffle board](https://memegenerator.net/instance/59721126), 
-or the [Issues](https://memegenerator.net/instance/59721126) page, and choose
+SkillDirectory project. Check out the [Waffle board](https://waffle.io/maryvilledev/skilldirectory), 
+or the [Issues](https://github.com/maryvilledev/skilldirectory/issues) page, and choose
 one to start on. :thumbsup:
