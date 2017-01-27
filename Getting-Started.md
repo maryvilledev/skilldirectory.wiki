@@ -1,22 +1,25 @@
 # Running SkillDirectory Locally
-1. Make sure Golang is installed, and your GOPATH is set 
+**1)** Make sure Golang is installed, and your GOPATH is set 
 (see https://golang.org/doc/install).
 
-2. Install glide by running `brew install glide` (You'll need to have 
+**2)** Install glide by running `brew install glide` (You'll need to have 
 [Homebrew](http://brew.sh/) installed to do that).
 
-4. Clone the repo onto your machine:
+**3)** Clone the repo onto your machine:
 ```
 cd $GOPATH/src # MUST clone into this specific directory!
 git clone https://github.com/maryvilledev/skilldirectory.git
 ```
 
-5. Install/download the dependencies:
+**4)** Install/download the dependencies:
 ```
 cd $GOPATH/src/skilldirectory
 glide install
 ```
-Run `./make` to start the server locally on port 8080 (see https://github.com/maryvilledev/skilldirectory/wiki/Make-File for more info on the `make` file).
+
+**5)** Run `./make` to start the server locally on port `8080` (see https://github.com/maryvilledev/skilldirectory/wiki/Make-File for more info on the `make` file).
+
+**Note: Make sure you have the Cassandra database from [skilldirectoryinfra](https://github.com/maryvilledev/skilldirectoryinfra) running, and listening on port `9042`, or the API will not be able to do anything.**
 
 If you haven't already, I suggest reading the [REST Requests](https://github.com/maryvilledev/skilldirectory/wiki/REST-Requests) page to learn how to interact with SkillDirectory once you've got it running.
 
