@@ -8,7 +8,6 @@ but I do not recommend it, as it might be rather slow and akward.
 We use [Postman](https://www.getpostman.com/), which is a great tool for testing
 REST APIs. To get started, visit that link and install the Postman app. Then:
 
-
 # Download the Set of SkillDirectory Requests 
 The `/resources` directory of the project contains a JSON file with sample
 requests for all the currently supported endpoints (please make sure to update
@@ -88,7 +87,7 @@ then you will see this:
 ```json
 {
   "name": "Java",
-  "skill_type": "database"
+  "skill_type": "compiled"
 }
 ```
 You can change the value of the `name` field to whatever you like. However, you
@@ -126,77 +125,3 @@ you requested, but possibly others that reference it as well. This behaviour
 varies depending on the specific data you are deleting, and isn't yet fully
 implemented in SkillDirectory. See this article on [referential integrity](http://www.programmerinterview.com/index.php/database-sql/what-is-referential-integrity/)
 for more information.
-
-# Creating Your Own Requests
-I've already explained how to use requests that have been imported into Postman,
-but it is worth explaining how to create new ones from scratch:
-
-## Creating and Performing a POST Request:
-We can add new skills by sending POST requests to the server [running locally](https://github.com/maryvilledev/skilldirectory/wiki/Getting-Started#running-skilldirectory-locally).
-  1. **Open** a new tab
-  2. **Select** "POST" from the dropdown
-  3. **Enter** the following URL: `http://localhost:8080/skills`
-  4. **Click** the "Body" tab
-  5. **Select** the "raw" option
-  6. **Select** the "JSON (application/json)" option from the orange dropdown 
-     (default is "Text")
-  7. **Enter** the following into the text field: 
-     `{ "name":"Java","skill_type":"database"}`
-  8. **Click** the blue "Send" button
-After sending the POST request, you will see console output from the terminal 
-running the SkillDirectory project. In this case, the output would simply be:
-```
-2016/12/07 15:15:19 Handling Skills Request: POST
-2016/12/07 15:15:19 New skill saved
-```
-Of course, the date and time will vary.
-
-### Creating and Performing a GET Request
-We can also perform queries, to obtain a list of skills that have been entered 
-into the database:
-  1. **Open** a new Postman tab
-  2. **Select** "GET" from the dropdown
-  3. **Enter** the following URL: http://localhost:8080/skills/
-  4. **Click** the blue "Send" button
-After sending the GET request, you will see the following console output:
-```
-2016/12/07 15:18:56 Handling Skills Request: GET
-```
-You will also see the following content in the "Body" tab of your GET Request in 
-Postman:
-```json
-[{
-  "id":"bbc23f7e-bcc2-11e6-9f43-6c4008bcfa84",
-  "name":"Java",
-  "skill_type":"database"
-}]
-```
-Note that the specific ID will vary. Also note that this is the result of 
-performing a GET request on a server that has only received a single POST 
-request for a skill. If multiple POST requests for skillshave been made, you 
-will see another entry for each additional skill. For example, if you had 
-performed 3 POST requests (and thus entered 3 skills total), you might see:
-```json
-[
- {
-  "id":"59317629-bcc3-11e6-9f43-6c4008bcfa84",
-  "name":"C++",
-  "skill_type":"compiled"
- },
- {
-  "id":"62b79945-bcc3-11e6-9f43-6c4008bcfa84",
-  "name":"Golang",
-  "skill_type":"compiled"
- },
- {
-  "id":"bbc23f7e-bcc2-11e6-9f43-6c4008bcfa84",
-  "name":"Java",
-  "skill_type":"compiled"
- }
-]
-```
-If you perform a GET request on a SkillDirectory project that has not received 
-any POST requests, then you will only see a pair of square brackets:
-```json 
-[]
-```
