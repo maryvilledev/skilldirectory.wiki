@@ -32,14 +32,14 @@ set of valid options:
 ```bash
 $ ./test --help
 Valid options are:
-  --verbose (turns on verbose output)
-  --200     (runs 200 suite of tests)
-  --400     (runs 400 suite of tests)
-  --file    (runs FILE suite of tests)
-  --export  (saves JSON file of environment after completion of specified suites)
-  --api-url=<URL to API> (sets the URL to hit when running tests)
-  --all     (runs all suites of tests; 200, 400, and FILE)
-  --help    (displays list of valid options)
+  -v, --verbose  (turns on verbose output)
+  --200          (runs 200 suite of tests)
+  --400          (runs 400 suite of tests)
+  --file         (runs FILE suite of tests)
+  -e, --export   (saves JSON file of environment after completion of specified suites)
+  -u, --api-url= (sets the URL to hit when running tests)
+  -a, --all      (runs all suites of tests; 200, 400, and FILE)
+  -h, --help     (displays list of valid options)
 ```
 
 So, if we want to run the 200 suite of tests, we would execute:
