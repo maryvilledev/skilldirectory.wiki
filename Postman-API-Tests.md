@@ -1,4 +1,3 @@
-# Postman API Tests
 The `/postman` directory contains files required to run integration tests on 
 the API interfacing with the database backend. The directory contains three
 suites of tests:
